@@ -4,10 +4,14 @@
 TFG del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web (2º DAW, curso 2026/2027)
 
 **Estado:** En desarrollo
+
 ---
+
 ## ¿Qué problema resuelve?
+
 Durante una sesión, el Dungeon Master alterna entre manuales, hojas de cálculo, reproductores de música y blocs de notas. Eso ralentiza los combates y provoca errores al llevar estados y daño.
 DMDeck reúne lo esencial en un panel ligero y gratuito, sin la complejidad de las mesas virtuales completas (VTT).
+
 ---
 ## Funcionalidades
 - [ ] Cuenta y acceso: registro, inicio de sesión, recuperar contraseña
@@ -23,6 +27,7 @@ DMDeck reúne lo esencial en un panel ligero y gratuito, sin la complejidad de l
 Lo que se ha dejado fuera del TFG para una fase posterior está en [extras-post-tfg.md](docs/hito2/extras-post-tfg.md).
 
 ---
+
 ## Tecnologías
 
 | Capa | Tecnología |
@@ -34,8 +39,10 @@ Lo que se ha dejado fuera del TFG para una fase posterior está en [extras-post-
 | Control de versiones | Git y GitHub |
 
 ---
+
 ## Documentación
 - [Extras y trabajo posterior al TFG](docs/hito2/extras-post-tfg.md)
+
 ---
 
 ## Estructura del repositorio
@@ -44,6 +51,7 @@ Lo que se ha dejado fuera del TFG para una fase posterior está en [extras-post-
 - `database/`: scripts y datos iniciales de la base de datos
 - `docs/`: documentación del proyecto, organizada por hitos
 - `docker-compose.yml`: entorno de desarrollo con Docker
+
 ---
 
 ## Autor
