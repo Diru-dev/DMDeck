@@ -51,9 +51,9 @@ El alcance inicial del proyecto era demasiado grande para un TFG. Se redujo a la
 - [ ] Buscador de notas y orden por fecha
 
 ### Enlaces
+- [ ] Más enlaces, organizados por categorías (reglas, monstruos, hechizos, objetos, recursos...)
 - [ ] Buscador de enlaces
 - [ ] «Ver todos» por categoría
-- [ ] Categorías adicionales
 
 ### Transversales
 - [ ] Diseño para móvil (versión responsive completa)
